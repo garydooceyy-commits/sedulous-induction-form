@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sedulous Rail — Briefing Record</title>
+<meta name="description" content="Sign the Sedulous Rail briefing record on your phone — toolbox talks, site briefings, newsletters and policy updates.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sedulous Rail — Briefing Record">
+<meta property="og:description" content="Sign the Sedulous Rail briefing record on your phone — toolbox talks, site briefings, newsletters and policy updates.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sedulous Rail — Briefing Record">
+<meta name="twitter:description" content="Sign the Sedulous Rail briefing record on your phone — toolbox talks, site briefings, newsletters and policy updates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#eef1ec; --panel:#ffffff; --panel-2:#f7f8f5;
+    --ink:#1a2420; --ink-muted:#54615a; --line:#c9d0c6; --line-strong:#a7b0a3;
+    --accent:#d45b12; --accent-ink:#ffffff; --accent-soft:#f6ded0;
+    --go:#2e6b3e; --go-soft:#dcece1; --stop:#b3261e; --stop-soft:#f6dcd9;
+    --shadow: 0 1px 2px rgba(20,26,20,.06), 0 6px 16px rgba(20,26,20,.06);
+    --radius: 14px;
+    --font-head: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif;
+    --font-body: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#12181a; --panel:#1b2225; --panel-2:#20282b;
+      --ink:#e8ece6; --ink-muted:#a7b1aa; --line:#333d39; --line-strong:#47524c;
+      --accent:#f0812f; --accent-ink:#1a1006; --accent-soft:#3a2515;
+      --go:#5cae6c; --go-soft:#1c3324; --stop:#e5695f; --stop-soft:#3a201d;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 20px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--paper); color:var(--ink); font-family:var(--font-body); -webkit-font-smoothing:antialiased; padding-inline:16px; min-height:100vh}
+  h1,h2,h3{font-family:var(--font-head); font-weight:700; text-wrap:balance; margin:0}
+  a{color:var(--accent)}
+  .topbar{max-width:640px; margin:0 auto; padding-top:18px; display:flex; align-items:baseline; justify-content:space-between; gap:12px}
+  .topbar .brand{font-family:var(--font-head); font-weight:700; font-size:19px; letter-spacing:.01em}
+  .topbar .doc-ref{font-family:var(--font-mono); font-size:11.5px; color:var(--ink-muted)}
+  .rail-wrap{max-width:640px; margin:14px auto 0; padding:0 2px}
+  .rail{display:flex; gap:4px; height:8px}
+  .tie{flex:1; border-radius:2px; background:var(--line)}
+  .tie.done{background:var(--go)} .tie.current{background:var(--accent)}
+  .rail-caption{display:flex; justify-content:space-between; margin-top:7px}
+  .rail-caption span{font-family:var(--font-mono); font-size:11px; color:var(--ink-muted)}
+  main{max-width:640px; margin:0 auto; padding-bottom:130px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px 20px; margin-top:18px}
+  .section-title{font-size:23px; margin-top:6px}
+  .section-intro{color:var(--ink-muted); font-size:14.5px; line-height:1.55; margin-top:8px}
+  .note{background:var(--panel-2); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:13.5px; color:var(--ink-muted); line-height:1.5; margin-top:14px}
+  .note.warn{background:var(--stop-soft); border-color:var(--stop); color:var(--stop)}
+  label.field-label{display:block; font-family:var(--font-head); font-weight:600; font-size:14.5px; margin-bottom:6px}
+  .opt{font-family:var(--font-body); font-weight:400; color:var(--ink-muted); font-size:13px}
+  input[type=text], input[type=date], input[type=url], input[type=password], input[type=tel], textarea{
+    width:100%; font-family:var(--font-body); font-size:16px; color:var(--ink);
+    background:var(--panel-2); border:1px solid var(--line-strong); border-radius:10px; padding:12px 13px; margin-bottom:16px}
+  input:focus, textarea:focus, button:focus-visible{outline:2px solid var(--accent); outline-offset:1px}
+  textarea{min-height:110px; resize:vertical}
+  .choice-row{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px}
+  .choice-row button{flex:1 1 auto; padding:11px 10px; font-size:14px; border-radius:10px; border:1.5px solid var(--line-strong); background:var(--panel-2); color:var(--ink); cursor:pointer; font-family:var(--font-body); font-weight:600}
+  .choice-row button.sel{background:var(--accent-soft); border-color:var(--accent); color:var(--accent)}
+  .mode-btn{display:block; width:100%; text-align:left; background:var(--panel-2); border:1.5px solid var(--line-strong); border-radius:12px; padding:16px; margin-top:12px; cursor:pointer; color:var(--ink); font-family:var(--font-body)}
+  .mode-btn b{display:block; font-family:var(--font-head); font-size:18px; margin-bottom:4px}
+  .mode-btn span{color:var(--ink-muted); font-size:14px; line-height:1.45}
+  .mode-btn:hover{border-color:var(--accent)}
+  .tick{display:flex; gap:12px; align-items:flex-start; padding:14px; border:1.5px solid var(--line-strong); border-radius:12px; background:var(--panel-2); cursor:pointer; margin-bottom:16px; font-size:15px; line-height:1.5}
+  .tick.sel{border-color:var(--go); background:var(--go-soft)}
+  .tick .box{flex:0 0 24px; height:24px; border-radius:6px; border:2px solid var(--line-strong); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--go); background:var(--panel)}
+  .tick.sel .box{border-color:var(--go)}
+  .sig-wrap{border:1.5px dashed var(--line-strong); border-radius:12px; background:#ffffff; overflow:hidden}
+  canvas.sigpad{width:100%; height:170px; touch-action:none; display:block}
+  .sig-actions{display:flex; justify-content:space-between; align-items:center; margin-top:8px; margin-bottom:6px}
+  .sig-actions button, .linkbtn{font-family:var(--font-head); font-weight:600; font-size:13px; letter-spacing:.03em; background:none; border:none; color:var(--ink-muted); cursor:pointer; padding:6px 0}
+  .small-mono{font-family:var(--font-mono); font-size:11px; color:var(--ink-muted)}
+  .att{display:flex; align-items:center; gap:10px; padding:10px 0; border-top:1px solid var(--line)}
+  .att:first-child{border-top:none}
+  .att img{width:96px; height:34px; object-fit:contain; background:#fff; border:1px solid var(--line); border-radius:6px}
+  .att .who{flex:1; font-size:15px} .att .who small{display:block; color:var(--ink-muted); font-family:var(--font-mono); font-size:11px}
+  .att button{background:none; border:none; color:var(--stop); font-size:13px; cursor:pointer; font-family:var(--font-head); font-weight:600}
+  .bigbtn{width:100%; font-family:var(--font-head); font-weight:700; font-size:16px; padding:14px 0; border-radius:11px; border:1.5px solid var(--accent); background:var(--accent-soft); color:var(--accent); cursor:pointer; margin-top:12px}
+  .bigbtn.solid{background:var(--accent); color:var(--accent-ink)}
+  .bigbtn:disabled{opacity:.45; cursor:not-allowed}
+  .brief-box{background:var(--panel-2); border:1px solid var(--line); border-radius:10px; padding:14px; margin-top:14px; font-size:15px; line-height:1.55; white-space:pre-wrap}
+  .meta-line{font-family:var(--font-mono); font-size:12px; color:var(--ink-muted); margin-top:6px}
+  .navbar{position:fixed; left:0; right:0; bottom:0; background:var(--paper); border-top:1px solid var(--line); padding:12px 16px calc(env(safe-area-inset-bottom) + 12px)}
+  .navbar:empty{display:none}
+  .navbar-inner{max-width:640px; margin:0 auto; display:flex; gap:10px}
+  .btn{flex:1; font-family:var(--font-head); font-weight:700; font-size:16px; padding:15px 0; border-radius:11px; border:1.5px solid var(--line-strong); cursor:pointer; background:var(--panel); color:var(--ink)}
+  .btn.primary{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+  .btn.primary:disabled{opacity:.45; cursor:not-allowed}
+  .btn.ghost{flex:0 0 84px}
+  .hero-mark{width:44px; height:44px; border-radius:10px; background:var(--accent); color:var(--accent-ink); display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-weight:700; font-size:20px; margin-bottom:14px}
+  .done-ref{font-family:var(--font-mono); font-size:14px; background:var(--panel-2); border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin-top:14px; word-break:break-all}
+  @media (max-width:420px){ .section-title{font-size:20px} canvas.sigpad{height:150px} }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">Sedulous Rail</div>
+  <div class="doc-ref">FORM 8 · ISSUE 1</div>
+</div>
+<div class="rail-wrap" id="railWrap">
+  <div class="rail" id="rail"></div>
+  <div class="rail-caption"><span id="railLabel"></span><span id="railName"></span></div>
+</div>
+<main id="app"></main>
+<div class="navbar"><div class="navbar-inner" id="navbar"></div></div>
+
+<script>
+(function(){
+"use strict";
+
+var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzqTT4PrSm8vyA-q-HxOj89dp8SVRS7Kb2Q7OK6y6fWqjp4cl6sk5Cfj5qjR9L6tan6Lg/exec";
+var DRAFT_KEY = "sedulous_briefing_draft_v1";
+var LIVE = SCRIPT_URL.indexOf("https://script.google.com/") === 0;
+
+var TYPES = ["Toolbox Talk","Site Briefing","Safety Briefing","Newsletter","Policy Update","Other"];
+var ACK_TEXT = "By signing below you acknowledge you have received the briefing as detailed above, and understand and will comply with its contents.";
+var BRIEFER_TEXT = "I have briefed the personnel listed above.";
+var ISSUER_TEXT = "I have issued this briefing and will make sure each person it applies to reads and signs it.";
+
+/* ---------------- flows ---------------- */
+var FLOWS = {
+  onsite: [
+    { id:"details", name:"Briefing details" },
+    { id:"attendees", name:"Sign-in" },
+    { id:"feedback", name:"Feedback" },
+    { id:"briefer", name:"Briefer sign-off" }
+  ],
+  setup: [
+    { id:"pin", name:"Access code" },
+    { id:"details", name:"Briefing details" },
+    { id:"briefer", name:"Sign & create link" }
+  ],
+  sign: [
+    { id:"read", name:"Read the briefing" },
+    { id:"signme", name:"Sign" }
+  ]
+};
+
+/* ---------------- state ---------------- */
+function todayISO(){ var d=new Date(); d.setMinutes(d.getMinutes()-d.getTimezoneOffset()); return d.toISOString().slice(0,10); }
+function ukDate(iso){ var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso||""); return m ? m[3]+"/"+m[2]+"/"+m[1] : (iso||""); }
+function newState(){
+  return {
+    mode:null, step:0,
+    type:null, typeOther:"", subject:"", date:todayISO(), location:"", details:"", docUrl:"", briefedBy:"",
+    attendees:[], cur:{ name:"", sentinel:"", ack:false, sig:null },
+    feedback:"",
+    brieferName:"", brieferSig:null, brieferAck:false,
+    pin:"", pinOk:false, pinMsg:"",
+    briefingId:null, linkConfirmed:false,
+    remote:null, remoteErr:"",
+    done:false, ref:null
+  };
+}
+var state = newState();
+var params = new URLSearchParams(location.search);
+var remoteId = params.get("b");
+
+if(remoteId){
+  state.mode = "sign";
+}else{
+  try{ var raw = localStorage.getItem(DRAFT_KEY); if(raw){ var s=JSON.parse(raw); if(s && !s.done && s.mode){ state = Object.assign(newState(), s); state.pin=""; state.pinOk = false; if(state.mode==="setup") state.step = 0; } } }catch(e){}
+}
+function saveDraft(){ if(state.mode==="sign") return; try{ var c=Object.assign({},state); c.pin=""; localStorage.setItem(DRAFT_KEY, JSON.stringify(c)); }catch(e){} }
+function clearDraft(){ try{ localStorage.removeItem(DRAFT_KEY); }catch(e){} }
+
+/* ---------------- dom helpers ---------------- */
+var app = document.getElementById("app"), navbar = document.getElementById("navbar");
+function el(tag, attrs, children){
+  var e = document.createElement(tag); attrs = attrs||{};
+  for(var k in attrs){
+    if(k==="class") e.className=attrs[k];
+    else if(k==="html") e.innerHTML=attrs[k];
+    else if(k.indexOf("on")===0) e.addEventListener(k.slice(2), attrs[k]);
+    else if(k==="value") e.value=attrs[k];
+    else e.setAttribute(k, attrs[k]);
+  }
+  (children||[]).forEach(function(c){ if(c!==null && c!==undefined && c!==false) e.appendChild(typeof c==="string"?document.createTextNode(c):c); });
+  return e;
+}
+function field(label, input, optional){
+  return [el("label",{class:"field-label"},[label, optional? el("span",{class:"opt"},["  (optional)"]) : null]), input];
+}
+function tickBox(text, on, toggle){
+  return el("div",{class:"tick"+(on?" sel":""), role:"checkbox", "aria-checked":on?"true":"false", tabindex:"0",
+    onclick:toggle, onkeydown:function(e){ if(e.key===" "||e.key==="Enter"){ e.preventDefault(); toggle(); } }},
+    [el("div",{class:"box"},[on?"✓":""]), el("div",{},[text])]);
+}
+
+/* ---------------- signature pad ---------------- */
+function sigPad(card, current, onChange){
+  var wrap = el("div",{class:"sig-wrap"}); var canvas = el("canvas",{class:"sigpad"}); wrap.appendChild(canvas); card.appendChild(wrap);
+  var acts = el("div",{class:"sig-actions"});
+  acts.appendChild(el("span",{class:"small-mono"},["Sign with your finger"]));
+  acts.appendChild(el("button",{onclick:function(){ ctx.clearRect(0,0,canvas.width,canvas.height); onChange(null); }},["Clear"]));
+  card.appendChild(acts);
+  var ctx, dpr = window.devicePixelRatio||1, drawing=false, last=null, drew=false;
+  setTimeout(function(){
+    var r = canvas.getBoundingClientRect();
+    canvas.width = r.width*dpr; canvas.height = r.height*dpr;
+    ctx = canvas.getContext("2d"); ctx.scale(dpr,dpr);
+    ctx.lineWidth = 2.4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.strokeStyle = "#111111";
+    if(current){ var img=new Image(); img.onload=function(){ ctx.drawImage(img,0,0,r.width,r.height); }; img.src=current; }
+  },0);
+  function pos(e){ var r=canvas.getBoundingClientRect(); var p=e.touches?e.touches[0]:e; return {x:p.clientX-r.left, y:p.clientY-r.top}; }
+  function start(e){ e.preventDefault(); drawing=true; last=pos(e); }
+  function move(e){ if(!drawing) return; e.preventDefault(); var p=pos(e); ctx.beginPath(); ctx.moveTo(last.x,last.y); ctx.lineTo(p.x,p.y); ctx.stroke(); last=p; drew=true; }
+  function end(){ if(!drawing) return; drawing=false; if(drew) onChange(exportSig(canvas)); }
+  canvas.addEventListener("pointerdown",start); canvas.addEventListener("pointermove",move); window.addEventListener("pointerup",end);
+  canvas.addEventListener("touchstart",start,{passive:false}); canvas.addEventListener("touchmove",move,{passive:false}); canvas.addEventListener("touchend",end);
+}
+// Downscale to keep the payload and the Sheet small; white background so it prints on the PDF.
+function exportSig(canvas){
+  var w = 480, h = Math.round(w * canvas.height / canvas.width);
+  var c = document.createElement("canvas"); c.width=w; c.height=h;
+  var x = c.getContext("2d"); x.fillStyle="#ffffff"; x.fillRect(0,0,w,h); x.drawImage(canvas,0,0,w,h);
+  return c.toDataURL("image/png");
+}
+
+/* ---------------- JSONP (reads from the backend) ---------------- */
+function jsonp(query, done){
+  if(!LIVE){ done(null); return; }
+  var cb = "cb_" + Math.random().toString(36).slice(2);
+  var s = document.createElement("script"), finished=false;
+  window[cb] = function(r){ finished=true; done(r); cleanup(); };
+  function cleanup(){ try{ delete window[cb]; }catch(e){ window[cb]=undefined; } if(s.parentNode) s.parentNode.removeChild(s); }
+  s.onerror = function(){ if(!finished){ finished=true; done(null); cleanup(); } };
+  setTimeout(function(){ if(!finished){ finished=true; done(null); cleanup(); } }, 15000);
+  s.src = SCRIPT_URL + "?" + query + "&callback=" + cb;
+  document.body.appendChild(s);
+}
+function post(payload){
+  if(!LIVE) return Promise.resolve();
+  return fetch(SCRIPT_URL,{method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify(payload)}).catch(function(){});
+}
+function newId(){
+  var a="ABCDEFGHJKLMNPQRSTUVWXYZ23456789", s="";
+  var r = new Uint32Array(6); (window.crypto||window.msCrypto).getRandomValues(r);
+  for(var i=0;i<6;i++) s += a[r[i]%a.length];
+  return "BR-" + s;
+}
+
+/* ---------------- render ---------------- */
+function flow(){ return FLOWS[state.mode] || []; }
+function render(){
+  app.innerHTML=""; navbar.innerHTML="";
+  var railWrap = document.getElementById("railWrap");
+  if(!state.mode || state.done){ railWrap.style.display="none"; }
+  else{
+    railWrap.style.display="";
+    var f = flow(), rail=document.getElementById("rail"); rail.innerHTML="";
+    f.forEach(function(s,i){ rail.appendChild(el("div",{class:"tie"+(i<state.step?" done":i===state.step?" current":"")})); });
+    document.getElementById("railLabel").textContent = "STEP " + (state.step+1) + " OF " + f.length;
+    document.getElementById("railName").textContent = f[state.step].name.toUpperCase();
+  }
+  var card = el("div",{class:"card"}); app.appendChild(card);
+  if(!LIVE){ card.appendChild(el("div",{class:"note warn"},["Test copy: this form is not connected yet, so nothing will be sent."])); }
+  if(state.done){ VIEWS.done(card); }
+  else if(!state.mode){ VIEWS.start(card); }
+  else { VIEWS[flow()[state.step].id](card); }
+  renderNav(); saveDraft();
+}
+function renderNav(){
+  navbar.innerHTML="";
+  if(!state.mode || state.done) return;
+  var f = flow(), step = f[state.step];
+  var back = el("button",{class:"btn ghost", onclick:function(){
+    if(state.step===0){ if(state.mode==="sign") return; if(confirm("Go back to the start? Anything entered will be cleared.")){ clearDraft(); state=newState(); render(); } return; }
+    state.step--; render(); window.scrollTo(0,0);
+  }},[state.step===0 ? "Exit" : "Back"]);
+  if(!(state.mode==="sign" && state.step===0)) navbar.appendChild(back);
+  var last = state.step===f.length-1;
+  var label = last ? (state.mode==="setup" ? "Create link" : "Submit") : "Next";
+  if(step.id==="pin") label = "Check code";
+  var ok = VALID[step.id] ? VALID[step.id]() : true;
+  var next = el("button",{class:"btn primary", onclick:function(){
+    if(!(VALID[step.id] ? VALID[step.id]() : true)) return;
+    if(step.id==="pin"){ doPin(next); return; }
+    if(last){ finish(next); return; }
+    state.step++; render(); window.scrollTo(0,0);
+  }},[label]);
+  if(!ok) next.disabled = true;
+  navbar.appendChild(next);
+}
+function refreshNav(){ renderNav(); saveDraft(); }
+
+/* ---------------- validation ---------------- */
+function sentinelOk(s){ return /^\d{5,8}$/.test(String(s||"").replace(/\s/g,"")); }
+var VALID = {
+  pin: function(){ return /^\d{4}$/.test(state.pin); },
+  details: function(){
+    var typeOk = state.type && (state.type!=="Other" || state.typeOther.trim());
+    var locOk = state.mode==="setup" || state.location.trim().length>1;
+    return !!(typeOk && state.subject.trim().length>2 && state.date && locOk && state.details.trim().length>4 && state.briefedBy.trim().length>1);
+  },
+  attendees: function(){ return state.attendees.length>0; },
+  feedback: function(){ return true; },
+  briefer: function(){ return state.brieferAck && state.brieferName.trim().length>1 && !!state.brieferSig; },
+  read: function(){ return !!state.remote; },
+  signme: function(){ return state.cur.name.trim().length>1 && sentinelOk(state.cur.sentinel) && state.cur.ack && !!state.cur.sig; }
+};
+
+/* ---------------- views ---------------- */
+var VIEWS = {};
+
+VIEWS.start = function(card){
+  card.appendChild(el("div",{class:"hero-mark"},["SR"]));
+  card.appendChild(el("h1",{class:"section-title"},["Briefing Record"]));
+  card.appendChild(el("p",{class:"section-intro"},["Record who has received a briefing: toolbox talks, site briefings, safety briefings, newsletters and policy updates. Choose how it's being signed."]));
+  card.appendChild(el("button",{class:"mode-btn", onclick:function(){ state=newState(); state.mode="onsite"; render(); }},[
+    el("b",{},["Brief on site"]), el("span",{},["You're with the lads now. Fill in the briefing, then pass this phone round so each person signs, then sign it off yourself."])]));
+  card.appendChild(el("button",{class:"mode-btn", onclick:function(){ state=newState(); state.mode="setup"; render(); }},[
+    el("b",{},["Send a briefing out to sign"]), el("span",{},["For newsletters, policy updates or anything the lads read in their own time. You'll get a link to send; each person reads it and signs on their own phone. Needs the office access code."])]));
+};
+
+VIEWS.pin = function(card){
+  card.appendChild(el("h2",{class:"section-title"},["Office access code"]));
+  card.appendChild(el("p",{class:"section-intro"},["Setting up a briefing to send out is for the office only. Enter the 4-digit access code."]));
+  field("Access code", el("input",{type:"password", inputmode:"numeric", maxlength:"4", autocomplete:"off", value:state.pin,
+    oninput:function(e){ state.pin=e.target.value.replace(/\D/g,"").slice(0,4); e.target.value=state.pin; state.pinMsg=""; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+  if(state.pinMsg) card.appendChild(el("div",{class:"note warn"},[state.pinMsg]));
+};
+function doPin(btn){
+  if(!LIVE){ state.pinOk=true; state.step++; render(); return; }
+  btn.disabled=true; btn.textContent="Checking…";
+  jsonp("action=checkpin&pin="+encodeURIComponent(state.pin), function(r){
+    if(r && r.ok){ state.pinOk=true; state.step++; render(); window.scrollTo(0,0); }
+    else{ state.pinMsg = !r ? "Couldn't reach the server. Check your signal and try again." : (r.locked ? "Too many wrong attempts. Try again in an hour." : "That code isn't right."); render(); }
+  });
+}
+
+VIEWS.details = function(card){
+  card.appendChild(el("h2",{class:"section-title"},["Briefing details"]));
+  card.appendChild(el("p",{class:"section-intro"},[state.mode==="setup" ? "What are the lads being asked to read? This is what they'll see when they open the link." : "What's being briefed, where and by whom."]));
+  card.appendChild(el("label",{class:"field-label"},["Type of briefing"]));
+  var row = el("div",{class:"choice-row"});
+  TYPES.forEach(function(t){ row.appendChild(el("button",{class:state.type===t?"sel":"", onclick:function(){ state.type=t; render(); }},[t])); });
+  card.appendChild(row);
+  if(state.type==="Other"){ card.appendChild(el("input",{type:"text", placeholder:"What type of briefing?", value:state.typeOther, oninput:function(e){ state.typeOther=e.target.value; refreshNav(); }})); }
+  field("Subject / title", el("input",{type:"text", value:state.subject, placeholder:"e.g. Manual handling, RAAS newsletter March 2026", oninput:function(e){ state.subject=e.target.value; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+  field("Date", el("input",{type:"date", value:state.date, oninput:function(e){ state.date=e.target.value; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+  field("Location / site", el("input",{type:"text", value:state.location, placeholder: state.mode==="setup" ? "Leave blank if it's not site-specific" : "e.g. Havant R&R, Limberline Rd",
+    oninput:function(e){ state.location=e.target.value; refreshNav(); }}), state.mode==="setup").forEach(function(n){ card.appendChild(n); });
+  field("Details of briefing", el("textarea",{placeholder:"The key points covered. Keep it to what the lads need to know and do.", oninput:function(e){ state.details=e.target.value; refreshNav(); }}, [state.details])).forEach(function(n){ card.appendChild(n); });
+  if(state.mode==="setup"){
+    field("Link to the document", el("input",{type:"url", value:state.docUrl, placeholder:"Paste a OneDrive/SharePoint share link to the newsletter or policy",
+      oninput:function(e){ state.docUrl=e.target.value.trim(); refreshNav(); }}), true).forEach(function(n){ card.appendChild(n); });
+    card.appendChild(el("div",{class:"note",style:"margin-top:-6px;margin-bottom:16px"},["Use a share link set to \"Anyone with the link can view\", or the lads won't be able to open it."]));
+  }
+  field("Briefed by", el("input",{type:"text", value:state.briefedBy, placeholder:"Name of the person giving the briefing", oninput:function(e){ var prev=state.briefedBy; state.briefedBy=e.target.value; if(!state.brieferName || state.brieferName===prev) state.brieferName=state.briefedBy; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+};
+
+VIEWS.attendees = function(card){
+  card.appendChild(el("h2",{class:"section-title"},["Sign-in"]));
+  card.appendChild(el("p",{class:"section-intro"},["Pass the phone to each person in turn. They enter their name and Sentinel number, tick to confirm, sign, then tap Save."]));
+  card.appendChild(el("div",{class:"note"},[ACK_TEXT]));
+  if(state.attendees.length){
+    var list = el("div",{style:"margin-top:14px"});
+    state.attendees.forEach(function(a,i){
+      list.appendChild(el("div",{class:"att"},[
+        el("div",{class:"who"},[a.name, el("small",{},["Sentinel " + a.sentinel])]),
+        el("img",{src:a.sig, alt:"Signature"}),
+        el("button",{onclick:function(){ if(confirm("Remove " + a.name + "'s signature?")){ state.attendees.splice(i,1); render(); } }},["Remove"])
+      ]));
+    });
+    card.appendChild(el("h3",{style:"margin-top:16px;font-size:17px"},[state.attendees.length + " signed so far"]));
+    card.appendChild(list);
+  }
+  var c = state.cur;
+  var box = el("div",{style:"margin-top:18px;padding-top:16px;border-top:2px solid var(--line)"});
+  box.appendChild(el("h3",{style:"font-size:18px;margin-bottom:12px"},[state.attendees.length ? "Next person" : "First person"]));
+  field("Full name", el("input",{type:"text", value:c.name, autocomplete:"off", oninput:function(e){ c.name=e.target.value; upd(); }})).forEach(function(n){ box.appendChild(n); });
+  field("Sentinel number", el("input",{type:"tel", inputmode:"numeric", value:c.sentinel, autocomplete:"off", placeholder:"From your Sentinel card", oninput:function(e){ c.sentinel=e.target.value.replace(/[^\d]/g,""); e.target.value=c.sentinel; upd(); }})).forEach(function(n){ box.appendChild(n); });
+  box.appendChild(tickBox("I have received this briefing, understand it and will comply with it.", c.ack, function(){ c.ack=!c.ack; render(); }));
+  sigPad(box, c.sig, function(png){ c.sig=png; upd(); });
+  var save = el("button",{class:"bigbtn solid", onclick:function(){
+    if(!(c.name.trim().length>1 && sentinelOk(c.sentinel) && c.ack && c.sig)) return;
+    if(state.attendees.some(function(a){ return a.sentinel===c.sentinel; })){ alert("Sentinel number " + c.sentinel + " has already signed this briefing."); return; }
+    state.attendees.push({ name:c.name.trim(), sentinel:c.sentinel, sig:c.sig, signedAt:new Date().toISOString() });
+    state.cur = { name:"", sentinel:"", ack:false, sig:null };
+    render(); window.scrollTo(0, 0);
+  }},["Save signature"]);
+  function upd(){ save.disabled = !(c.name.trim().length>1 && sentinelOk(c.sentinel) && c.ack && c.sig); refreshNav(); }
+  box.appendChild(save); upd();
+  card.appendChild(box);
+  if(!state.attendees.length) card.appendChild(el("p",{class:"small-mono",style:"margin-top:12px"},["At least one person needs to sign before you can carry on."]));
+};
+
+VIEWS.feedback = function(card){
+  card.appendChild(el("h2",{class:"section-title"},["Feedback from staff"]));
+  card.appendChild(el("p",{class:"section-intro"},["Any questions, concerns or comments raised during the briefing. Leave blank if there were none."]));
+  field("Feedback comments", el("textarea",{oninput:function(e){ state.feedback=e.target.value; }}, [state.feedback]), true).forEach(function(n){ card.appendChild(n); });
+};
+
+VIEWS.briefer = function(card){
+  var setup = state.mode==="setup";
+  card.appendChild(el("h2",{class:"section-title"},[setup ? "Sign & create the link" : "Briefer sign-off"]));
+  card.appendChild(el("p",{class:"section-intro"},[setup ? "Sign to confirm you're issuing this briefing. You'll then get a link to send to the lads." :
+    "Hand the phone back to the person who gave the briefing. " + state.attendees.length + " " + (state.attendees.length===1?"person has":"people have") + " signed."]));
+  card.appendChild(tickBox(setup ? ISSUER_TEXT : BRIEFER_TEXT, state.brieferAck, function(){ state.brieferAck=!state.brieferAck; render(); }));
+  field("Your full name", el("input",{type:"text", value:state.brieferName, oninput:function(e){ state.brieferName=e.target.value; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+  sigPad(card, state.brieferSig, function(png){ state.brieferSig=png; refreshNav(); });
+  card.appendChild(el("div",{class:"small-mono"},["Date: " + ukDate(todayISO())]));
+};
+
+/* ----- remote: the lad's view ----- */
+VIEWS.read = function(card){
+  if(!state.remote){
+    card.appendChild(el("h2",{class:"section-title"},["Loading briefing…"]));
+    if(state.remoteErr){ card.innerHTML=""; card.appendChild(el("h2",{class:"section-title"},["Briefing not found"])); card.appendChild(el("p",{class:"section-intro"},[state.remoteErr])); return; }
+    if(!LIVE){ state.remote = { id:remoteId, type:"Newsletter", subject:"Example briefing", date:todayISO(), location:"", details:"This is a test copy. The real briefing text appears here.", docUrl:"", briefedBy:"Gary Doocey" }; setTimeout(render,0); return; }
+    jsonp("action=getbriefing&id="+encodeURIComponent(remoteId), function(r){
+      if(r && r.ok){ state.remote=r.briefing; }
+      else{ state.remoteErr = !r ? "Couldn't reach the server. Check your signal and open the link again." : (r.closed ? "This briefing has been closed and is no longer taking signatures." : "This link doesn't match a briefing. Check you've got the full link, or ask the office to resend it."); }
+      render();
+    });
+    return;
+  }
+  var b = state.remote;
+  card.appendChild(el("div",{class:"eyebrow small-mono"},[(b.type||"Briefing").toUpperCase()]));
+  card.appendChild(el("h2",{class:"section-title"},[b.subject]));
+  card.appendChild(el("div",{class:"meta-line"},[ukDate(b.date) + (b.location ? " · " + b.location : "") + " · Briefed by " + b.briefedBy]));
+  card.appendChild(el("div",{class:"brief-box"},[b.details]));
+  if(b.docUrl && /^https:\/\//i.test(b.docUrl)){
+    card.appendChild(el("a",{href:b.docUrl, target:"_blank", rel:"noopener", style:"text-decoration:none"},[el("button",{class:"bigbtn"},["Open the document"])]));
+    card.appendChild(el("p",{class:"small-mono",style:"margin-top:8px"},["Read the document fully before you sign."]));
+  }
+};
+VIEWS.signme = function(card){
+  var c = state.cur, b = state.remote || {};
+  card.appendChild(el("h2",{class:"section-title"},["Sign to confirm"]));
+  card.appendChild(el("p",{class:"section-intro"},["You're signing for: " + (b.subject||"")]));
+  field("Full name", el("input",{type:"text", value:c.name, autocomplete:"name", oninput:function(e){ c.name=e.target.value; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+  field("Sentinel number", el("input",{type:"tel", inputmode:"numeric", value:c.sentinel, placeholder:"From your Sentinel card", oninput:function(e){ c.sentinel=e.target.value.replace(/[^\d]/g,""); e.target.value=c.sentinel; refreshNav(); }})).forEach(function(n){ card.appendChild(n); });
+  card.appendChild(tickBox(ACK_TEXT, c.ack, function(){ c.ack=!c.ack; render(); }));
+  field("Any comments or questions", el("textarea",{style:"min-height:70px", oninput:function(e){ state.feedback=e.target.value; }}, [state.feedback]), true).forEach(function(n){ card.appendChild(n); });
+  card.appendChild(el("label",{class:"field-label"},["Signature"]));
+  sigPad(card, c.sig, function(png){ c.sig=png; refreshNav(); });
+  card.appendChild(el("div",{class:"small-mono"},["Date: " + ukDate(todayISO())]));
+};
+
+VIEWS.done = function(card){
+  card.appendChild(el("div",{class:"hero-mark",style:"background:var(--go)"},["✓"]));
+  if(state.mode==="setup"){
+    var link = location.origin + location.pathname + "?b=" + state.briefingId;
+    card.appendChild(el("h2",{class:"section-title"},["Briefing created"]));
+    card.appendChild(el("p",{class:"section-intro"},["Send this link to everyone who needs to read and sign \"" + state.subject + "\". Each signature is emailed to the office with the updated Form 8 attached."]));
+    card.appendChild(el("div",{class:"done-ref"},[link]));
+    if(!state.linkConfirmed) card.appendChild(el("div",{class:"note"},[LIVE ? "Couldn't confirm the briefing was saved yet. Open the link yourself to check before sending it out." : "Test copy: the link won't work until the form is connected."]));
+    card.appendChild(el("button",{class:"bigbtn solid", onclick:function(ev){
+      var msg = "Please read and sign: " + state.subject + "\n" + link;
+      if(navigator.share){ navigator.share({title:"Sedulous Rail briefing", text:msg}).catch(function(){}); }
+      else if(navigator.clipboard){ navigator.clipboard.writeText(msg); ev.target.textContent="Copied"; }
+    }},[navigator.share ? "Share the link" : "Copy the link"]));
+    card.appendChild(el("a",{href:"https://wa.me/?text=" + encodeURIComponent("Please read and sign: " + state.subject + "\n" + link), target:"_blank", rel:"noopener", style:"text-decoration:none"},[el("button",{class:"bigbtn"},["Send on WhatsApp"])]));
+    card.appendChild(el("button",{class:"linkbtn", style:"margin-top:14px", onclick:function(){ state=newState(); render(); }},["Start another briefing"]));
+  }else if(state.mode==="sign"){
+    card.appendChild(el("h2",{class:"section-title"},["Signed, thank you"]));
+    card.appendChild(el("p",{class:"section-intro"},["Thanks " + state.cur.name.split(" ")[0] + ", your signature for \"" + ((state.remote||{}).subject||"") + "\" has been sent to Sedulous Rail. You don't need to do anything else."]));
+    card.appendChild(el("div",{class:"done-ref"},[state.ref||""]));
+  }else{
+    card.appendChild(el("h2",{class:"section-title"},["Briefing record submitted"]));
+    card.appendChild(el("p",{class:"section-intro"},[state.attendees.length + " signatures for \"" + state.subject + "\" have been sent to Sedulous Rail. The signed Form 8 will be emailed to the office."]));
+    card.appendChild(el("div",{class:"done-ref"},[state.ref||""]));
+    card.appendChild(el("button",{class:"bigbtn", onclick:function(){ state=newState(); state.mode="onsite"; render(); }},["Start another briefing"]));
+  }
+};
+
+/* ---------------- submit ---------------- */
+function briefingFields(){
+  return { type: state.type==="Other" ? ("Other - " + state.typeOther.trim()) : state.type,
+    subject: state.subject.trim(), date: state.date, location: state.location.trim(), details: state.details.trim(),
+    docUrl: state.docUrl, briefedBy: state.briefedBy.trim() };
+}
+function finish(btn){
+  btn.disabled = true; btn.textContent = "Sending…";
+  var now = new Date().toISOString();
+  if(state.mode==="onsite"){
+    state.ref = newId();
+    post({ action:"onsite", id:state.ref, briefing:briefingFields(), attendees:state.attendees, feedback:state.feedback.trim(),
+      brieferName:state.brieferName.trim(), brieferSig:state.brieferSig, brieferSignedAt:now, submittedAt:now })
+    .then(function(){ state.done=true; clearDraft(); render(); window.scrollTo(0,0); });
+  }else if(state.mode==="setup"){
+    state.briefingId = newId();
+    post({ action:"create", id:state.briefingId, pin:state.pin, briefing:briefingFields(),
+      brieferName:state.brieferName.trim(), brieferSig:state.brieferSig, brieferSignedAt:now, submittedAt:now })
+    .then(function(){
+      var tries=0;
+      (function check(){
+        jsonp("action=getbriefing&id="+state.briefingId, function(r){
+          if(r && r.ok){ state.linkConfirmed=true; done(); }
+          else if(++tries<5){ setTimeout(check, 2000); }
+          else{ done(); }
+        });
+      })();
+      function done(){ state.done=true; clearDraft(); render(); window.scrollTo(0,0); }
+    });
+  }else if(state.mode==="sign"){
+    state.ref = "SIG-" + Date.now().toString(36).toUpperCase();
+    post({ action:"sign", briefingId:remoteId, ref:state.ref, name:state.cur.name.trim(), sentinel:state.cur.sentinel,
+      sig:state.cur.sig, feedback:state.feedback.trim(), signedAt:now })
+    .then(function(){ state.done=true; render(); window.scrollTo(0,0); });
+  }
+}
+
+render();
+})();
+</script>
+</body>
+</html>
